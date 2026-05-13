@@ -1,0 +1,83 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #111;
+  color: white;
+}
+
+.app {
+  text-align: center;
+  padding: 30px;
+}
+
+.hero-list {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: #222;
+  padding: 20px;
+  width: 220px;
+  border-radius: 12px;
+}
+
+button {
+  padding: 8px 14px;
+  border: none;
+  cursor: pointer;
+  border-radius: 6px;
+}
+ /* --------------------V2--------------------body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.app {
+  min-height: 100vh;
+  padding: 30px;
+  text-align: center;
+}
+
+.dark {
+  background: #111;
+  color: white;
+}
+
+.light {
+  background: white;
+  color: black;
+}
+
+.hero-list {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.card {
+  width: 220px;
+  padding: 15px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+input {
+  padding: 8px;
+  margin: 15px;
+}
+
+button {
+  padding: 8px 12px;
+  cursor: pointer;
+  margin: 8px;
+} */
